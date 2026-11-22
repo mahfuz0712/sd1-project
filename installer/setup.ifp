@@ -26,14 +26,15 @@
       </OperatingSystem>
     </Prerequisites>
     <UserInterface>
-      <WizardImage filePath="&lt;main&gt;"/>
-      <HeaderImage filePath="&lt;main&gt;"/>
+      <WizardImage filePath="D:\cProjects\hospitalManagementSystem\installer\wizard.bmp"/>
+      <HeaderImage filePath="D:\cProjects\hospitalManagementSystem\installer\header.bmp"/>
       <Label isEnabled="true"/>
       <VisualStyle isEnabled="true"/>
     </UserInterface>
     <InstallationFiles defaultInstallationPath="&lt;ProgramFiles&gt;\&lt;Company&gt;\&lt;AppName&gt;\" isDefaultInstallationPathAlterable ="false">
       <InstallationFile size="241.1 KB" type="exe">D:\cProjects\hospitalManagementSystem\dist\hospital.exe</InstallationFile>
       <InstallationFile size="66.3 KB" type="o">D:\cProjects\hospitalManagementSystem\dist\resource.o</InstallationFile>
+      <InstallationFile size="N/A" type="[Folder]">D:\cProjects\hospitalManagementSystem\data\data\</InstallationFile>
     </InstallationFiles>
     <Languages>
       <Language>English</Language>
